@@ -28,6 +28,12 @@ and helping engineering teams build with AI effectively.
 Contributing to open source out of genuine interest, mostly at the
 intersection of big data and AI agent infrastructure.
 
+## Tollarch
+
+I build [Tollarch](https://github.com/caoergou/tollarch), a self-hosted AI gateway for teams. Give a scheduled job its own key, let it share a budget with the people who run it, and look up a charge by request ID.
+
+[Try the demo](https://eric.run.place/tollarch/#demo) · [See why a weekly report stopped at step nine](https://eric.run.place/tollarch/site-docs/shared-budget.html)
+
 ---
 
 ## Stats
