@@ -32,7 +32,7 @@ intersection of big data and AI agent infrastructure.
 
 I build [Tollarch](https://github.com/caoergou/tollarch), a self-hosted AI gateway for teams. Give a scheduled job its own key, let it share a budget with the people who run it, and look up a charge by request ID.
 
-[Try the demo](https://itseric.dev/tollarch/#demo) · [See why a weekly report stopped at step nine](https://itseric.dev/tollarch/site-docs/shared-budget.html)
+[Try the demo](https://tollarch.itseric.dev/#demo) · [See why a weekly report stopped at step nine](https://tollarch.itseric.dev/site-docs/shared-budget.html)
 
 ---
 
