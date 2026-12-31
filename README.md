@@ -5,7 +5,7 @@
 **Full-Stack Engineer · Agent Harness · AI Advocate**
 
 [![Email](https://img.shields.io/badge/Email-itsericsmail@gmail.com-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:itsericsmail@gmail.com)
-[![Website](https://img.shields.io/badge/Website-eric.run.place-4A90E2?style=flat-square)](https://eric.run.place)
+[![Website](https://img.shields.io/badge/Website-itseric.dev-4A90E2?style=flat-square)](https://itseric.dev)
 [![即刻](https://img.shields.io/badge/即刻-jike.city%2Fergou-FFB800?style=flat-square)](https://jike.city/ergou)
 ![Visitor](https://komarev.com/ghpvc/?username=caoergou&style=flat-square&color=58A6FF)
 
@@ -32,7 +32,7 @@ intersection of big data and AI agent infrastructure.
 
 I build [Tollarch](https://github.com/caoergou/tollarch), a self-hosted AI gateway for teams. Give a scheduled job its own key, let it share a budget with the people who run it, and look up a charge by request ID.
 
-[Try the demo](https://eric.run.place/tollarch/#demo) · [See why a weekly report stopped at step nine](https://eric.run.place/tollarch/site-docs/shared-budget.html)
+[Try the demo](https://tollarch.itseric.dev/#demo) · [See why a weekly report stopped at step nine](https://tollarch.itseric.dev/site-docs/shared-budget.html)
 
 ---
 
